@@ -1,0 +1,6 @@
+.env
+node_modules/
+adsxora.db
+adsxora.db-shm
+adsxora.db-wal
+npm-debug.log*
